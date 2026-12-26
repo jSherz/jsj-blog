@@ -10,10 +10,10 @@ Unless you're a big fan of raw Markdown, you can view the blog at [https://jsher
 
 ## Developing and publishing
 
-Install rbenv and then Ruby version 3.4.7
+Install rbenv and then Ruby version 3.4.13
 
 ```bash
-rbenv install 3.4.7
+rbenv install 3.4.13
 ```
 
 To run a development server on port 4000, use:
