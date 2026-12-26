@@ -1,4 +1,4 @@
-FROM ruby:2.6-slim
+FROM ruby:3.4.13-slim
 
 RUN mkdir -p /usr/src/blog && \
     apt-get update && \
