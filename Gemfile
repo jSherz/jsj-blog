@@ -8,5 +8,6 @@ gem 'jekyll-sitemap'
 gem 'jekyll-feed'
 
 gem 'base64'
+gem 'bigdecimal'
 gem 'csv'
 gem 'logger'
