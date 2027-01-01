@@ -28,3 +28,5 @@ To build the assets ready to upload to your favourite CDN:
 ```bash
 bundle exec jekyll build
 ```
+
+Merging to `main` publishes the site: the [GitHub Actions workflow](.github/workflows/github-actions-deploy.yml) builds it, syncs `_site/` to S3 and invalidates the CloudFront cache. Pull requests are built but not deployed.
